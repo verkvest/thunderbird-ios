@@ -31,7 +31,7 @@ jobs:
           fetch-depth: 0
 
       - name: Xcode Select Version
-        uses: mobiledevops/xcode-select-version-action@7b50160de7c8bd6a8c4ee2c2e6b5ee0983886c0b # v1.1.0
+        uses: mobiledevops/xcode-select-version-action@eeab212339f546d3a18b4c837ddf36d362025414 # v1.2.0
         with:
           xcode-select-version: ${{ env.XCODE_VERSION }}
 
